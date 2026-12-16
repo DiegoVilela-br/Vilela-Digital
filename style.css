@@ -371,3 +371,14 @@ footer {
 @media (prefers-reduced-motion: reduce) {
     .revelar { opacity: 1; transform: none; transition: none; }
 }
+
+/* Foto de céu no topo, com véu azul para o texto */
+#inicio {
+    background:
+        linear-gradient(180deg, rgba(11, 111, 164, 0.45), rgba(56, 182, 227, 0.25) 60%, rgba(244, 249, 252, 0.9)),
+        url('assets/images/ceu.jpg') center / cover no-repeat;
+}
+
+#inicio h2, #inicio p {
+    text-shadow: 0 2px 18px rgba(11, 60, 90, 0.45);
+}
