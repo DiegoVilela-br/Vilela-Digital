@@ -210,3 +210,21 @@ footer {
 #contato {
     padding-bottom: 100px;
 }
+
+/* Link do projeto no portfólio */
+.projeto a {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 12px 22px;
+    border: 1px solid #d4af37;
+    border-radius: 999px;
+    color: #d4af37;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.projeto a:hover {
+    background-color: #d4af37;
+    color: #111111;
+}
