@@ -228,3 +228,146 @@ footer {
     background-color: #d4af37;
     color: #111111;
 }
+
+/* ---------- Tema azul-céu (identidade Vilela Digital) ---------- */
+:root {
+    --ceu: #38b6e3;
+    --ceu-profundo: #0b6fa4;
+    --grafite: #10161c;
+    --texto-escuro: #16222c;
+    --texto-suave-escuro: #4a5b68;
+}
+
+body {
+    background-color: #f4f9fc;
+    color: var(--texto-escuro);
+}
+
+header {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid #dcebf3;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(10px);
+}
+
+header h1 { color: var(--texto-escuro); }
+span { color: var(--ceu-profundo); }
+nav a { color: var(--texto-escuro); }
+nav a:hover { color: var(--ceu-profundo); }
+
+#inicio {
+    min-height: 92vh;
+    background: linear-gradient(180deg, #7fd0f2 0%, var(--ceu) 55%, #dff3fc 100%);
+    color: #ffffff;
+}
+
+#inicio h2 {
+    font-size: clamp(2.4rem, 7vw, 4.5rem);
+    line-height: 1.08;
+}
+
+#inicio h2 span { color: #ffffff; text-decoration: underline; text-decoration-color: rgba(255,255,255,0.55); text-underline-offset: 8px; }
+#inicio p { color: rgba(255, 255, 255, 0.92); }
+
+.botao {
+    background-color: #ffffff;
+    color: var(--ceu-profundo);
+    border-radius: 999px;
+    padding: 16px 34px;
+    box-shadow: 0 12px 30px rgba(11, 111, 164, 0.28);
+}
+
+.botao:hover {
+    background-color: var(--grafite);
+    color: #ffffff;
+}
+
+/* Seções claras */
+#sobre, #servicos { background-color: #f4f9fc; }
+#sobre h2, #servicos h2 { color: var(--texto-escuro); }
+#sobre p, #servicos p { color: var(--texto-suave-escuro); }
+
+.card {
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid #dcebf3;
+    border-radius: 20px;
+    box-shadow: 0 18px 40px rgba(11, 111, 164, 0.10);
+    backdrop-filter: blur(12px);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 26px 50px rgba(11, 111, 164, 0.16);
+}
+
+.card h3 { color: var(--texto-escuro); }
+.card p { color: var(--texto-suave-escuro); }
+
+/* Exemplos: seção grafite com vidro, como no vídeo */
+#portfolio {
+    background: linear-gradient(180deg, var(--grafite), #1a2833);
+    color: #ffffff;
+}
+
+#portfolio h2 { color: #ffffff; }
+#portfolio p { color: rgba(255, 255, 255, 0.78); }
+
+.projeto {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    transition: transform 0.35s ease, background 0.35s ease;
+}
+
+.projeto:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.13);
+}
+
+.projeto h3 { color: #ffffff; }
+.projeto p { color: rgba(255, 255, 255, 0.78); }
+
+.projeto a {
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    border-radius: 999px;
+}
+
+.projeto a:hover {
+    background-color: #ffffff;
+    color: var(--grafite);
+}
+
+/* Contato e rodapé */
+#contato {
+    background: linear-gradient(180deg, #dff3fc, #ffffff);
+    color: var(--texto-escuro);
+}
+
+#contato h2 { color: var(--texto-escuro); }
+#contato p { color: var(--texto-suave-escuro); }
+
+footer {
+    background-color: var(--grafite);
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* Animação de entrada ao rolar */
+.revelar {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.revelar.visivel {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .revelar { opacity: 1; transform: none; transition: none; }
+}
