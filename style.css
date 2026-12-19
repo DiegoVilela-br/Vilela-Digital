@@ -487,3 +487,27 @@ footer {
     border-top: 1px solid var(--borda-tech);
     color: var(--texto-suave-tech);
 }
+
+/* Investimento */
+#investimento { background-color: var(--fundo-tech); }
+#investimento h2 { color: var(--texto-tech); }
+#investimento .descricao { color: var(--texto-suave-tech); }
+.plano { text-align: left; position: relative; width: 340px; max-width: 100%; }
+.preco-partir { color: var(--texto-suave-tech); margin: 14px 0 18px; }
+.preco-partir strong { color: var(--ciano); font-size: 2rem; }
+.plano ul { list-style: none; }
+.plano li { color: var(--texto-suave-tech); padding: 7px 0 7px 26px; position: relative; }
+.plano li::before { content: '✓'; color: var(--azul-eletrico); font-weight: bold; position: absolute; left: 0; }
+.destaque-plano { border: 2px solid var(--azul-eletrico); }
+.selo-plano {
+    position: absolute;
+    top: -13px;
+    right: 18px;
+    background: linear-gradient(90deg, var(--azul-eletrico), var(--ciano));
+    color: #04121f;
+    font-size: 0.78rem;
+    font-weight: bold;
+    padding: 4px 14px;
+    border-radius: 999px;
+}
+.condicoes { color: var(--texto-suave-tech); margin: 34px auto 26px; }
