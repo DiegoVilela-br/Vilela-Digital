@@ -511,3 +511,8 @@ footer {
     border-radius: 999px;
 }
 .condicoes { color: var(--texto-suave-tech); margin: 34px auto 26px; }
+
+.condicoes { color: var(--texto-suave-tech); margin: 34px auto 26px; }
+
+.cuidado-mensal { color: var(--texto-suave-tech); margin: 0 auto 26px; max-width: 720px; }
+.cuidado-mensal strong { color: var(--ciano); }
